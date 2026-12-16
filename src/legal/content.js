@@ -12,8 +12,8 @@ const link = (text, href) => ({ text, href })
 export const privacy = {
   en: {
     title: 'Privacy Policy',
-    updated: 'Last updated: December 16, 2026',
-    intro: 'Spendex is a personal finance app for iPhone and iPad. You do not create an account, and the app does not connect to your bank. Your records stay on your device unless you use an AI feature or share a file yourself.',
+    updated: 'Last updated: December 17, 2026',
+    intro: 'Finance (previously called Spendex) is a personal finance app for iPhone and iPad. You do not create an account, and the app does not connect to your bank. Your records stay on your device unless you use an AI feature or share a file yourself.',
     sections: [
       { title: 'What stays on your device', body: [
         'Your transactions, accounts, budgets, recurring payments, categories, notes and the name you enter in the app are stored on your device. We do not have a copy and cannot see them.',
@@ -35,7 +35,7 @@ export const privacy = {
         'You can withdraw your permission at any time in the app: More > Security > Data sharing with AI.',
       ]},
       { title: 'Purchases', body: [
-        'Apple takes the payment. We never see your card or bank details. RevenueCat checks for us whether Premium is active. It processes a random app user ID, your purchase history for Spendex, and technical data such as the device type, system version and country.',
+        'Apple takes the payment. We never see your card or bank details. RevenueCat checks for us whether Premium is active. It processes a random app user ID, your purchase history for the app, and technical data such as the device type, system version and country.',
       ]},
       { title: 'What we do not do', body: [
         ['We do not sell your data.',
@@ -54,7 +54,7 @@ export const privacy = {
         'Depending on where you live, for example under the GDPR or the Turkish KVKK, you may have the right to ask about, correct or delete personal data and to object to its use. Because your records are on your device, you can do most of this yourself in the app. For anything else, contact us through the support page.',
       ]},
       { title: 'Children', body: [
-        'Spendex is a general finance app and is not directed at children. We do not knowingly collect personal data from children.',
+        'This is a general finance app and is not directed at children. We do not knowingly collect personal data from children.',
       ]},
       { title: 'This website', body: [
         'These pages are hosted on GitHub Pages and load fonts from Google Fonts. Both may process your IP address to deliver the page. We do not use cookies or analytics here. Your language choice is kept in your browser.',
@@ -65,7 +65,7 @@ export const privacy = {
          link('RevenueCat privacy policy', REVENUECAT_URL)],
       ]},
       { title: 'Changes and contact', body: [
-        'If the app starts handling data differently, we will update this page and the date above. Spendex is published by the developer named on its App Store page.',
+        'If the app starts handling data differently, we will update this page and the date above. Finance is published by the developer named on its App Store page.',
         link('Contact us on the support page on GitHub', ISSUES_URL),
         'Messages there are public. Please do not include financial or personal details. If your request is private, just ask for a private way to reach us.',
       ]},
@@ -73,8 +73,8 @@ export const privacy = {
   },
   tr: {
     title: 'Gizlilik Politikası',
-    updated: 'Son güncelleme: 16 Aralık 2026',
-    intro: 'Spendex, iPhone ve iPad için bir kişisel finans uygulamasıdır. Üyelik açmazsın ve uygulama bankana bağlanmaz. Bir yapay zekâ özelliğini kullanmadığın ya da bir dosyayı kendin paylaşmadığın sürece kayıtların cihazında kalır.',
+    updated: 'Son güncelleme: 17 Aralık 2026',
+    intro: 'Finans (önceki adıyla Spendex), iPhone ve iPad için bir kişisel finans uygulamasıdır. Üyelik açmazsın ve uygulama bankana bağlanmaz. Bir yapay zekâ özelliğini kullanmadığın ya da bir dosyayı kendin paylaşmadığın sürece kayıtların cihazında kalır.',
     sections: [
       { title: 'Cihazında kalanlar', body: [
         'İşlemlerin, hesapların, bütçelerin, düzenli ödemelerin, kategorilerin, notların ve uygulamaya yazdığın ad cihazında saklanır. Bizde kopyası yoktur, bunları göremeyiz.',
@@ -96,7 +96,7 @@ export const privacy = {
         'İznini istediğin an uygulamadan geri alabilirsin: Daha Fazla > Güvenlik > Yapay zekâ ile veri paylaşımı.',
       ]},
       { title: 'Satın almalar', body: [
-        'Ödemeyi Apple alır. Kart ya da banka bilgilerini hiçbir zaman görmeyiz. Premium’un açık olup olmadığını bizim için RevenueCat kontrol eder. RevenueCat rastgele bir uygulama kullanıcı kimliğini, Spendex satın alma geçmişini ve cihaz türü, sistem sürümü, ülke gibi teknik verileri işler.',
+        'Ödemeyi Apple alır. Kart ya da banka bilgilerini hiçbir zaman görmeyiz. Premium’un açık olup olmadığını bizim için RevenueCat kontrol eder. RevenueCat rastgele bir uygulama kullanıcı kimliğini, uygulamadaki satın alma geçmişini ve cihaz türü, sistem sürümü, ülke gibi teknik verileri işler.',
       ]},
       { title: 'Yapmadıklarımız', body: [
         ['Verilerini satmayız.',
@@ -115,7 +115,7 @@ export const privacy = {
         'Yaşadığın yere göre, örneğin KVKK ya da GDPR kapsamında, kişisel verilerin hakkında bilgi alma, düzeltme, silme ve kullanımına itiraz etme hakların olabilir. Kayıtların cihazında olduğu için bunların çoğunu uygulamada kendin yapabilirsin. Diğer konular için destek sayfasından bize ulaş.',
       ]},
       { title: 'Çocuklar', body: [
-        'Spendex genel bir finans uygulamasıdır ve çocuklara yönelik değildir. Çocuklardan bilerek kişisel veri toplamayız.',
+        'Bu, genel bir finans uygulamasıdır ve çocuklara yönelik değildir. Çocuklardan bilerek kişisel veri toplamayız.',
       ]},
       { title: 'Bu site', body: [
         'Bu sayfalar GitHub Pages üzerinde barınır ve yazı tiplerini Google Fonts’tan yükler. İkisi de sayfayı iletmek için IP adresini işleyebilir. Burada çerez ya da analiz aracı kullanmayız. Dil seçimin tarayıcında saklanır.',
@@ -126,7 +126,7 @@ export const privacy = {
          link('RevenueCat gizlilik politikası', REVENUECAT_URL)],
       ]},
       { title: 'Değişiklikler ve iletişim', body: [
-        'Uygulama verileri farklı işlemeye başlarsa bu sayfayı ve üstteki tarihi güncelleriz. Spendex’i, App Store sayfasında adı yazan geliştirici yayımlar.',
+        'Uygulama verileri farklı işlemeye başlarsa bu sayfayı ve üstteki tarihi güncelleriz. Finans’ı, App Store sayfasında adı yazan geliştirici yayımlar.',
         link('GitHub’daki destek sayfasından bize ulaş', ISSUES_URL),
         'Oradaki mesajlar herkese açıktır. Finansal ya da kişisel bilgi yazma. Konun özelse yalnızca özel bir iletişim yolu istediğini yaz.',
       ]},
@@ -137,11 +137,11 @@ export const privacy = {
 export const terms = {
   en: {
     title: 'Terms of Service',
-    updated: 'Last updated: December 16, 2026',
-    intro: 'These terms apply when you use the Spendex app. By using the app you accept them.',
+    updated: 'Last updated: December 17, 2026',
+    intro: 'These terms apply when you use the Finance app, previously called Spendex. By using the app you accept them.',
     sections: [
-      { title: 'What Spendex does', body: [
-        'Spendex helps you record income and expenses, follow budgets and recurring payments, and see reports. You enter the records yourself. The app does not connect to your bank, hold money or make payments.',
+      { title: 'What Finance does', body: [
+        'Finance helps you record income and expenses, follow budgets and recurring payments, and see reports. You enter the records yourself. The app does not connect to your bank, hold money or make payments.',
       ]},
       { title: 'Not financial advice', body: [
         'Totals, reports and AI answers are for information only. They are not financial, investment, tax or legal advice. AI answers can be wrong or incomplete, so check them against your records before you decide anything. Check scanned receipts before saving too.',
@@ -154,7 +154,7 @@ export const terms = {
          'Payment is charged to your Apple account when you confirm the purchase.',
          'Monthly and yearly subscriptions renew automatically unless you cancel at least 24 hours before the current period ends. The renewal is charged within the last 24 hours of the period.',
          'You can manage or cancel a subscription in your Apple account settings. Premium stays active until the paid period ends.',
-         'The lifetime purchase does not renew. It is valid for as long as Spendex is available.',
+         'The lifetime purchase does not renew. It is valid for as long as Finance is available.',
          'Buying the lifetime option does not cancel an existing subscription. Cancel it yourself in your Apple account settings.'],
         'Apple handles refunds under its own rules.',
         link('Ask Apple for a refund', APPLE_REFUND_URL),
@@ -180,11 +180,11 @@ export const terms = {
   },
   tr: {
     title: 'Kullanım Koşulları',
-    updated: 'Son güncelleme: 16 Aralık 2026',
-    intro: 'Bu koşullar Spendex uygulamasını kullanırken geçerlidir. Uygulamayı kullanarak bunları kabul edersin.',
+    updated: 'Son güncelleme: 17 Aralık 2026',
+    intro: 'Bu koşullar, önceki adı Spendex olan Finans uygulamasını kullanırken geçerlidir. Uygulamayı kullanarak bunları kabul edersin.',
     sections: [
-      { title: 'Spendex ne yapar?', body: [
-        'Spendex gelir ve giderlerini kaydetmene, bütçelerini ve düzenli ödemelerini takip etmene ve rapor görmene yardım eder. Kayıtları sen girersin. Uygulama bankana bağlanmaz, para tutmaz ve ödeme yapmaz.',
+      { title: 'Finans ne yapar?', body: [
+        'Finans, gelir ve giderlerini kaydetmene, bütçelerini ve düzenli ödemelerini takip etmene ve rapor görmene yardım eder. Kayıtları sen girersin. Uygulama bankana bağlanmaz, para tutmaz ve ödeme yapmaz.',
       ]},
       { title: 'Finansal tavsiye değildir', body: [
         'Toplamlar, raporlar ve yapay zekâ yanıtları yalnızca bilgi içindir. Finans, yatırım, vergi ya da hukuk tavsiyesi değildir. Yapay zekâ yanıtları yanlış ya da eksik olabilir, karar vermeden önce kayıtlarınla karşılaştır. Taranan fişleri de kaydetmeden önce kontrol et.',
@@ -197,7 +197,7 @@ export const terms = {
          'Ödeme, satın almayı onayladığında Apple hesabından alınır.',
          'Aylık ve yıllık abonelikler, dönem bitmeden en az 24 saat önce iptal etmezsen otomatik yenilenir. Yenileme ücreti dönemin son 24 saati içinde alınır.',
          'Aboneliğini Apple hesap ayarlarından yönetebilir ya da iptal edebilirsin. Premium, ödediğin dönem bitene kadar açık kalır.',
-         'Ömür boyu satın alma yenilenmez. Spendex yayında olduğu sürece geçerlidir.',
+         'Ömür boyu satın alma yenilenmez. Finans yayında olduğu sürece geçerlidir.',
          'Ömür boyu seçeneği almak var olan aboneliğini iptal etmez. Aboneliği Apple hesap ayarlarından kendin iptal etmelisin.'],
         'Para iadelerini Apple kendi kurallarına göre yürütür.',
         link('Apple’dan iade iste', APPLE_REFUND_URL),
@@ -237,7 +237,7 @@ export const support = {
         'Open the Premium screen and choose Restore Purchases. Use the same Apple account you paid with and check your internet connection.',
       ]},
       { title: 'How do I cancel my subscription?', body: [
-        'Open Settings on your iPhone, tap your name, then Subscriptions, and choose Spendex. Deleting the app does not cancel the subscription.',
+        'Open Settings on your iPhone, tap your name, then Subscriptions, and choose Finance. It can still be listed as Spendex, its earlier name. Deleting the app does not cancel the subscription.',
         link('Apple’s instructions', APPLE_SUBSCRIPTIONS_URL),
       ]},
       { title: 'How do I get a refund?', body: [
@@ -245,12 +245,12 @@ export const support = {
         link('Ask Apple for a refund', APPLE_REFUND_URL),
       ]},
       { title: 'How do I move my records to a new device?', body: [
-        'Use Apple’s device transfer, or restore the new device from an iCloud or computer backup of the old one. The app’s records come with it. Spendex cannot open a backup file from another device yet, so do not rely on a shared backup file for this.',
+        'Use Apple’s device transfer, or restore the new device from an iCloud or computer backup of the old one. The app’s records come with it. Finance cannot open a backup file from another device yet, so do not rely on a shared backup file for this.',
       ]},
       { title: 'I deleted something by mistake', body: [
         'Open More > Data & backups > Restore Backup and choose a backup. Restoring replaces all current records.',
       ]},
-      { title: 'Does Spendex connect to my bank?', body: [
+      { title: 'Does Finance connect to my bank?', body: [
         'No. You add records yourself or scan a receipt. The app never asks for bank passwords.',
       ]},
       { title: 'A scanned receipt is wrong', body: [
@@ -277,7 +277,7 @@ export const support = {
         'Premium ekranını açıp Satın Alımları Geri Yükle’ye dokun. Ödemeyi yaptığın Apple hesabını kullan ve internet bağlantını kontrol et.',
       ]},
       { title: 'Aboneliğimi nasıl iptal ederim?', body: [
-        'iPhone’unda Ayarlar’ı aç, adına dokun, Abonelikler’e gir ve Spendex’i seç. Uygulamayı silmek aboneliği iptal etmez.',
+        'iPhone’unda Ayarlar’ı aç, adına dokun, Abonelikler’e gir ve Finans’ı seç. Orada önceki adı Spendex ile de görünebilir. Uygulamayı silmek aboneliği iptal etmez.',
         link('Apple’ın anlatımı', APPLE_SUBSCRIPTIONS_URL),
       ]},
       { title: 'Nasıl para iadesi alırım?', body: [
@@ -285,12 +285,12 @@ export const support = {
         link('Apple’dan iade iste', APPLE_REFUND_URL),
       ]},
       { title: 'Kayıtlarımı yeni cihaza nasıl taşırım?', body: [
-        'Apple’ın cihaz aktarımını kullan ya da yeni cihazı eskisinin iCloud veya bilgisayar yedeğinden kur. Uygulamadaki kayıtlar da birlikte gelir. Spendex başka cihazdan gelen bir yedek dosyasını henüz açamıyor, bu iş için paylaştığın yedek dosyasına güvenme.',
+        'Apple’ın cihaz aktarımını kullan ya da yeni cihazı eskisinin iCloud veya bilgisayar yedeğinden kur. Uygulamadaki kayıtlar da birlikte gelir. Finans başka cihazdan gelen bir yedek dosyasını henüz açamıyor, bu iş için paylaştığın yedek dosyasına güvenme.',
       ]},
       { title: 'Yanlışlıkla bir şey sildim', body: [
         'Daha Fazla > Veri ve yedekleme > Yedeği Geri Yükle’den bir yedek seç. Geri yükleme, şu anki tüm kayıtların yerine geçer.',
       ]},
-      { title: 'Spendex bankama bağlanır mı?', body: [
+      { title: 'Finans bankama bağlanır mı?', body: [
         'Hayır. Kayıtları sen eklersin ya da fiş taratırsın. Uygulama banka şifreni hiçbir zaman istemez.',
       ]},
       { title: 'Taranan fiş yanlış çıktı', body: [
