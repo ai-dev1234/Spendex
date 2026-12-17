@@ -8,7 +8,7 @@ export const home = {
     lead: 'Finance is an income and expense tracker for iPhone and iPad. You add what you earn and spend, and it shows you the month. No sign-up and no bank connection.',
     download: 'Download on the App Store',
     requires: 'Free to download. Needs iOS or iPadOS 17 or later.',
-    rename: 'Finance was previously called Spendex. Until version 2.0 arrives, the App Store shows the app with its old name and design.',
+    rename: 'Finance was previously called Spendex.',
     homeAlt: 'Home screen with the total balance, this month’s spending by category and the remaining budget',
     features: [
       { image: 'entry', tone: 'mint', title: 'Add an expense in a few taps',
@@ -52,7 +52,7 @@ export const home = {
     lead: 'Finans, iPhone ve iPad için bir gelir gider takip uygulaması. Kazandığını ve harcadığını eklersin, ayın durumunu gösterir. Üyelik yok, banka bağlantısı yok.',
     download: 'App Store’dan indir',
     requires: 'İndirmesi ücretsiz. iOS ya da iPadOS 17 ve üzeri gerekir.',
-    rename: 'Finans’ın önceki adı Spendex’ti. 2.0 sürümü yayımlanana kadar App Store’da eski adı ve tasarımıyla görünür.',
+    rename: 'Finans’ın önceki adı Spendex’ti.',
     homeAlt: 'Toplam bakiyeyi, bu ayın kategorilere göre harcamasını ve kalan bütçeyi gösteren ana sayfa',
     features: [
       { image: 'entry', tone: 'mint', title: 'Harcamanı birkaç dokunuşla ekle',
